@@ -1,0 +1,4 @@
+# ninja log v7
+1	427	1795211210892869347	Ch1/CMakeFiles/toyc-ch1.dir/parser/AST.cpp.o	f94b256fc118a6e4
+1	576	1795211210892632638	Ch1/CMakeFiles/toyc-ch1.dir/toyc.cpp.o	14cf41ccd14b3cf7
+576	655	1795211211468334408	Ch1/toyc-ch1	3970bd17fafef04c
