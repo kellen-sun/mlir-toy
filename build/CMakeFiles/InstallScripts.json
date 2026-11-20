@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/kellensun/Documents/projects/mlir-toy/build/cmake_install.cmake",
+		"/Users/kellensun/Documents/projects/mlir-toy/build/Ch1/cmake_install.cmake",
+		"/Users/kellensun/Documents/projects/mlir-toy/build/Ch2/cmake_install.cmake",
+		"/Users/kellensun/Documents/projects/mlir-toy/build/Ch2/include/cmake_install.cmake",
+		"/Users/kellensun/Documents/projects/mlir-toy/build/Ch2/include/toy/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
