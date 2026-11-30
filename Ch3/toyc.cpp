@@ -131,7 +131,7 @@ static int dumpMLIR() {
       return 4;
   }
 
-  module->print(llvm::errs());
+  module->dump();
   return 0;
 }
 

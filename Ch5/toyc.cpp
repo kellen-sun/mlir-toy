@@ -168,7 +168,7 @@ static int dumpMLIR() {
   if (mlir::failed(pm.run(*module)))
     return 4;
 
-  module->print(llvm::errs());
+  module->dump();
   return 0;
 }
 
