@@ -1,3 +1,5 @@
+include_directories(${CMAKE_CURRENT_BINARY_DIR}/include)
+
 # For a better template to copy, see examples/standalone
 add_subdirectory(include)
 
