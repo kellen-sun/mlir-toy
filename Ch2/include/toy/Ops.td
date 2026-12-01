@@ -109,6 +109,26 @@ def AddOp : Toy_Op<"add"> {
 }
 
 //===----------------------------------------------------------------------===//
+// NegateOp
+//===----------------------------------------------------------------------===//
+
+def NegateOp : Toy_Op<"negate", [Pure]> {
+  let summary = "Negates a tensor";
+  let description = [{
+    Negates a tensor while maintaining the shape
+  }];
+
+  let arguments = (ins F64Tensor:$inp);
+  let results = (outs F64Tensor);
+
+  let builders = [
+    OpBuilder<(ins "Value":$inp)>
+  ];
+
+  let assemblyFormat = "$inp attr-dict `:` type($inp) `to` type(results)";
+}
+
+//===----------------------------------------------------------------------===//
 // FuncOp
 //===----------------------------------------------------------------------===//
 

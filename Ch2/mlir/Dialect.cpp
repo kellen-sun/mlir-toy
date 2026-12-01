@@ -187,6 +187,16 @@ mlir::ParseResult AddOp::parse(mlir::OpAsmParser &parser,
 void AddOp::print(mlir::OpAsmPrinter &p) { printBinaryOp(p, *this); }
 
 //===----------------------------------------------------------------------===//
+// AddOp
+//===----------------------------------------------------------------------===//
+
+void NegateOp::build(mlir::OpBuilder &builder, mlir::OperationState &state,
+                  mlir::Value inp) {
+  state.addTypes(UnrankedTensorType::get(builder.getF64Type()));
+  state.addOperands({inp});
+}
+
+//===----------------------------------------------------------------------===//
 // GenericCallOp
 //===----------------------------------------------------------------------===//
 
