@@ -254,6 +254,16 @@ void AddOp::print(mlir::OpAsmPrinter &p) { printBinaryOp(p, *this); }
 void AddOp::inferShapes() { getResult().setType(getLhs().getType()); }
 
 //===----------------------------------------------------------------------===//
+// NegateOp
+//===----------------------------------------------------------------------===//
+
+void NegateOp::build(mlir::OpBuilder &builder, mlir::OperationState &state,
+                  mlir::Value inp) {
+  state.addTypes(UnrankedTensorType::get(builder.getF64Type()));
+  state.addOperands({inp});
+}
+
+//===----------------------------------------------------------------------===//
 // CastOp
 //===----------------------------------------------------------------------===//
 
