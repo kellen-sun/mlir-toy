@@ -25,3 +25,24 @@
 --- !FileInfo:
   filepath: "/Users/kellensun/Documents/projects/mlir-toy/Ch3/mlir/ToyCombine.td"
   includes: "/Users/kellensun/Documents/projects/mlir-toy/Ch3;/opt/homebrew/Cellar/llvm/23.1.6/include;/opt/homebrew/Cellar/llvm/23.1.6/include;/Users/kellensun/Documents/projects/mlir-toy/build/Ch3/include;/Users/kellensun/Documents/projects/mlir-toy/Ch3/include"
+--- !FileInfo:
+  filepath: "/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/Ops.td"
+  includes: "/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy;/opt/homebrew/Cellar/llvm/23.1.6/include;/opt/homebrew/Cellar/llvm/23.1.6/include;/Users/kellensun/Documents/projects/mlir-toy/Ch4/include"
+--- !FileInfo:
+  filepath: "/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/Ops.td"
+  includes: "/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy;/opt/homebrew/Cellar/llvm/23.1.6/include;/opt/homebrew/Cellar/llvm/23.1.6/include;/Users/kellensun/Documents/projects/mlir-toy/Ch4/include"
+--- !FileInfo:
+  filepath: "/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/Ops.td"
+  includes: "/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy;/opt/homebrew/Cellar/llvm/23.1.6/include;/opt/homebrew/Cellar/llvm/23.1.6/include;/Users/kellensun/Documents/projects/mlir-toy/Ch4/include"
+--- !FileInfo:
+  filepath: "/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/Ops.td"
+  includes: "/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy;/opt/homebrew/Cellar/llvm/23.1.6/include;/opt/homebrew/Cellar/llvm/23.1.6/include;/Users/kellensun/Documents/projects/mlir-toy/Ch4/include"
+--- !FileInfo:
+  filepath: "/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/ShapeInferenceInterface.td"
+  includes: "/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy;/opt/homebrew/Cellar/llvm/23.1.6/include;/opt/homebrew/Cellar/llvm/23.1.6/include;/Users/kellensun/Documents/projects/mlir-toy/Ch4/include"
+--- !FileInfo:
+  filepath: "/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/ShapeInferenceInterface.td"
+  includes: "/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy;/opt/homebrew/Cellar/llvm/23.1.6/include;/opt/homebrew/Cellar/llvm/23.1.6/include;/Users/kellensun/Documents/projects/mlir-toy/Ch4/include"
+--- !FileInfo:
+  filepath: "/Users/kellensun/Documents/projects/mlir-toy/Ch4/mlir/ToyCombine.td"
+  includes: "/Users/kellensun/Documents/projects/mlir-toy/Ch4;/opt/homebrew/Cellar/llvm/23.1.6/include;/opt/homebrew/Cellar/llvm/23.1.6/include;/Users/kellensun/Documents/projects/mlir-toy/Ch4/include"

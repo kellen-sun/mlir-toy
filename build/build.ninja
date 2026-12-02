@@ -634,6 +634,288 @@ build Ch3/include/toy/Ops.h.inc | ${cmake_ninja_workdir}Ch3/include/toy/Ops.h.in
   deps = gcc
   restat = 1
 
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# /Users/kellensun/Documents/projects/mlir-toy/CMakeLists.txt
+# =============================================================================
+
+
+#############################################
+# Utility command for ToyCh4CombineIncGen
+
+build Ch4/ToyCh4CombineIncGen: phony Ch4/CMakeFiles/ToyCh4CombineIncGen Ch4/ToyCombine.inc
+
+# =============================================================================
+# Object build statements for EXECUTABLE target toyc-ch4
+
+
+#############################################
+# Order-only phony target for toyc-ch4
+
+build cmake_object_order_depends_target_toyc-ch4: phony || Ch4/ToyCh4CombineIncGen Ch4/include/toy/ToyCh4OpsIncGen Ch4/include/toy/ToyCh4ShapeInferenceInterfaceIncGen
+
+build Ch4/CMakeFiles/toyc-ch4.dir/toyc.cpp.o: CXX_COMPILER__toyc-ch4_unscanned_ /Users/kellensun/Documents/projects/mlir-toy/Ch4/toyc.cpp || cmake_object_order_depends_target_toyc-ch4
+  DEFINES = -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+  DEP_FILE = Ch4/CMakeFiles/toyc-ch4.dir/toyc.cpp.o.d
+  FLAGS = -fPIC -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -Xclang -fno-pch-timestamp -std=gnu++17 -arch arm64   -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -fno-exceptions -funwind-tables
+  INCLUDES = -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include -I/Users/kellensun/Documents/projects/mlir-toy/build/Ch4 -I/Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include
+  OBJECT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+  OBJECT_FILE_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+  TARGET_SUPPORT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+
+build Ch4/CMakeFiles/toyc-ch4.dir/parser/AST.cpp.o: CXX_COMPILER__toyc-ch4_unscanned_ /Users/kellensun/Documents/projects/mlir-toy/Ch4/parser/AST.cpp || cmake_object_order_depends_target_toyc-ch4
+  DEFINES = -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+  DEP_FILE = Ch4/CMakeFiles/toyc-ch4.dir/parser/AST.cpp.o.d
+  FLAGS = -fPIC -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -Xclang -fno-pch-timestamp -std=gnu++17 -arch arm64   -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -fno-exceptions -funwind-tables
+  INCLUDES = -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include -I/Users/kellensun/Documents/projects/mlir-toy/build/Ch4 -I/Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include
+  OBJECT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+  OBJECT_FILE_DIR = Ch4/CMakeFiles/toyc-ch4.dir/parser
+  TARGET_SUPPORT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+
+build Ch4/CMakeFiles/toyc-ch4.dir/mlir/MLIRGen.cpp.o: CXX_COMPILER__toyc-ch4_unscanned_ /Users/kellensun/Documents/projects/mlir-toy/Ch4/mlir/MLIRGen.cpp || cmake_object_order_depends_target_toyc-ch4
+  DEFINES = -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+  DEP_FILE = Ch4/CMakeFiles/toyc-ch4.dir/mlir/MLIRGen.cpp.o.d
+  FLAGS = -fPIC -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -Xclang -fno-pch-timestamp -std=gnu++17 -arch arm64   -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -fno-exceptions -funwind-tables
+  INCLUDES = -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include -I/Users/kellensun/Documents/projects/mlir-toy/build/Ch4 -I/Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include
+  OBJECT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+  OBJECT_FILE_DIR = Ch4/CMakeFiles/toyc-ch4.dir/mlir
+  TARGET_SUPPORT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+
+build Ch4/CMakeFiles/toyc-ch4.dir/mlir/Dialect.cpp.o: CXX_COMPILER__toyc-ch4_unscanned_ /Users/kellensun/Documents/projects/mlir-toy/Ch4/mlir/Dialect.cpp || cmake_object_order_depends_target_toyc-ch4
+  DEFINES = -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+  DEP_FILE = Ch4/CMakeFiles/toyc-ch4.dir/mlir/Dialect.cpp.o.d
+  FLAGS = -fPIC -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -Xclang -fno-pch-timestamp -std=gnu++17 -arch arm64   -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -fno-exceptions -funwind-tables
+  INCLUDES = -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include -I/Users/kellensun/Documents/projects/mlir-toy/build/Ch4 -I/Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include
+  OBJECT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+  OBJECT_FILE_DIR = Ch4/CMakeFiles/toyc-ch4.dir/mlir
+  TARGET_SUPPORT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+
+build Ch4/CMakeFiles/toyc-ch4.dir/mlir/ShapeInferencePass.cpp.o: CXX_COMPILER__toyc-ch4_unscanned_ /Users/kellensun/Documents/projects/mlir-toy/Ch4/mlir/ShapeInferencePass.cpp || cmake_object_order_depends_target_toyc-ch4
+  DEFINES = -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+  DEP_FILE = Ch4/CMakeFiles/toyc-ch4.dir/mlir/ShapeInferencePass.cpp.o.d
+  FLAGS = -fPIC -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -Xclang -fno-pch-timestamp -std=gnu++17 -arch arm64   -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -fno-exceptions -funwind-tables
+  INCLUDES = -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include -I/Users/kellensun/Documents/projects/mlir-toy/build/Ch4 -I/Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include
+  OBJECT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+  OBJECT_FILE_DIR = Ch4/CMakeFiles/toyc-ch4.dir/mlir
+  TARGET_SUPPORT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+
+build Ch4/CMakeFiles/toyc-ch4.dir/mlir/ToyCombine.cpp.o: CXX_COMPILER__toyc-ch4_unscanned_ /Users/kellensun/Documents/projects/mlir-toy/Ch4/mlir/ToyCombine.cpp || cmake_object_order_depends_target_toyc-ch4
+  DEFINES = -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS
+  DEP_FILE = Ch4/CMakeFiles/toyc-ch4.dir/mlir/ToyCombine.cpp.o.d
+  FLAGS = -fPIC -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -Xclang -fno-pch-timestamp -std=gnu++17 -arch arm64   -D__STDC_CONSTANT_MACROS -D__STDC_FORMAT_MACROS -D__STDC_LIMIT_MACROS -fno-exceptions -funwind-tables
+  INCLUDES = -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include -I/Users/kellensun/Documents/projects/mlir-toy/build/Ch4 -I/Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include
+  OBJECT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+  OBJECT_FILE_DIR = Ch4/CMakeFiles/toyc-ch4.dir/mlir
+  TARGET_SUPPORT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target toyc-ch4
+
+
+#############################################
+# Link the executable Ch4/toyc-ch4
+
+build Ch4/toyc-ch4: CXX_EXECUTABLE_LINKER__toyc-ch4_ Ch4/CMakeFiles/toyc-ch4.dir/toyc.cpp.o Ch4/CMakeFiles/toyc-ch4.dir/parser/AST.cpp.o Ch4/CMakeFiles/toyc-ch4.dir/mlir/MLIRGen.cpp.o Ch4/CMakeFiles/toyc-ch4.dir/mlir/Dialect.cpp.o Ch4/CMakeFiles/toyc-ch4.dir/mlir/ShapeInferencePass.cpp.o Ch4/CMakeFiles/toyc-ch4.dir/mlir/ToyCombine.cpp.o | /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRAnalysis.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRCastInterfaces.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRCallInterfaces.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRFunctionInterfaces.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRIR.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRParser.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRPass.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRSideEffectInterfaces.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRTransforms.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRBytecodeReader.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRAsmParser.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRMemOpInterfaces.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRMemorySlotInterfaces.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRRuntimeVerifiableOpInterface.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRTransformUtils.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRSubsetOpInterface.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRValueBoundsOpInterface.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRDestinationStyleOpInterface.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRRewrite.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRRewritePDL.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRPDLToPDLInterp.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRPass.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRAnalysis.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRDataLayoutInterfaces.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRDialectUtils.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRInferIntDivisibilityOpInterface.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRInferStridedMetadataInterface.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRInferIntRangeInterface.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRLoopLikeInterface.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRControlFlowInterfaces.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRPresburger.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRViewLikeInterface.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRPDLInterpDialect.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRFunctionInterfaces.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRCallInterfaces.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRPDLDialect.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRSideEffectInterfaces.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRInferTypeOpInterface.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRUBDialect.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRIR.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRSupport.a /opt/homebrew/Cellar/llvm/23.1.6/lib/libLLVM.23.1.dylib || Ch4/ToyCh4CombineIncGen Ch4/include/toy/ToyCh4OpsIncGen Ch4/include/toy/ToyCh4ShapeInferenceInterfaceIncGen
+  FLAGS = -fPIC -fvisibility-inlines-hidden -Werror=date-time -Werror=unguarded-availability-new -Wall -Wextra -Wno-unused-parameter -Wwrite-strings -Wcast-qual -Wmissing-field-initializers -Wimplicit-fallthrough -Wcovered-switch-default -Wno-noexcept-type -Wnon-virtual-dtor -Wdelete-non-virtual-dtor -Wsuggest-override -Wstring-conversion -Wno-pass-failed -Wmisleading-indentation -Wctad-maybe-unsupported -fdiagnostics-color -Xclang -fno-pch-timestamp -arch arm64
+  LINK_FLAGS = -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -Wl,-dead_strip -Wl,-no_warn_duplicate_libraries
+  LINK_LIBRARIES = -Wl,-rpath,@loader_path/../lib -Wl,-rpath,/opt/homebrew/Cellar/llvm/23.1.6/lib  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRAnalysis.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRCastInterfaces.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRCallInterfaces.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRFunctionInterfaces.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRIR.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRParser.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRPass.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRSideEffectInterfaces.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRTransforms.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRBytecodeReader.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRAsmParser.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRMemOpInterfaces.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRMemorySlotInterfaces.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRRuntimeVerifiableOpInterface.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRTransformUtils.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRSubsetOpInterface.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRValueBoundsOpInterface.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRDestinationStyleOpInterface.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRRewrite.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRRewritePDL.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRPDLToPDLInterp.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRPass.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRAnalysis.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRDataLayoutInterfaces.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRDialectUtils.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRInferIntDivisibilityOpInterface.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRInferStridedMetadataInterface.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRInferIntRangeInterface.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRLoopLikeInterface.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRControlFlowInterfaces.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRPresburger.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRViewLikeInterface.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRPDLInterpDialect.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRFunctionInterfaces.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRCallInterfaces.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRPDLDialect.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRSideEffectInterfaces.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRInferTypeOpInterface.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRUBDialect.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRIR.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libMLIRSupport.a  /opt/homebrew/Cellar/llvm/23.1.6/lib/libLLVM.23.1.dylib
+  OBJECT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+  POST_BUILD = :
+  PRE_LINK = :
+  TARGET_FILE = Ch4/toyc-ch4
+  TARGET_PDB = toyc-ch4.dbg
+  TARGET_SUPPORT_DIR = Ch4/CMakeFiles/toyc-ch4.dir
+
+
+#############################################
+# Utility command for edit_cache
+
+build Ch4/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = cd /Users/kellensun/Documents/projects/mlir-toy/build/Ch4 && /opt/homebrew/bin/ccmake -S/Users/kellensun/Documents/projects/mlir-toy -B/Users/kellensun/Documents/projects/mlir-toy/build
+  DESC = Running CMake cache editor...
+  pool = console
+  restat = 1
+
+build Ch4/edit_cache: phony Ch4/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build Ch4/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = cd /Users/kellensun/Documents/projects/mlir-toy/build/Ch4 && /opt/homebrew/bin/cmake --regenerate-during-build -S/Users/kellensun/Documents/projects/mlir-toy -B/Users/kellensun/Documents/projects/mlir-toy/build
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build Ch4/rebuild_cache: phony Ch4/CMakeFiles/rebuild_cache.util
+
+
+#############################################
+# Phony custom command for Ch4/CMakeFiles/ToyCh4CombineIncGen
+
+build Ch4/CMakeFiles/ToyCh4CombineIncGen | ${cmake_ninja_workdir}Ch4/CMakeFiles/ToyCh4CombineIncGen: phony Ch4/ToyCombine.inc Ch4/ToyCombine.inc
+
+
+#############################################
+# Custom command for Ch4/ToyCombine.inc
+
+build Ch4/ToyCombine.inc | ${cmake_ninja_workdir}Ch4/ToyCombine.inc: CUSTOM_COMMAND /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen /Users/kellensun/Documents/projects/mlir-toy/Ch4/mlir/ToyCombine.td
+  COMMAND = cd /Users/kellensun/Documents/projects/mlir-toy/build/Ch4 && /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen -gen-rewriters -I/Users/kellensun/Documents/projects/mlir-toy/Ch4 -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include /Users/kellensun/Documents/projects/mlir-toy/Ch4/mlir/ToyCombine.td --write-if-changed -o ToyCombine.inc -d ToyCombine.inc.d && /opt/homebrew/bin/cmake -E cmake_transform_depfile Ninja gccdepfile /Users/kellensun/Documents/projects/mlir-toy /Users/kellensun/Documents/projects/mlir-toy/Ch4 /Users/kellensun/Documents/projects/mlir-toy/build /Users/kellensun/Documents/projects/mlir-toy/build/Ch4 /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/ToyCombine.inc.d /Users/kellensun/Documents/projects/mlir-toy/build/CMakeFiles/d/85f6639e33cad86f987f8f0e8d5c0d8f0d860ea8a82862b0114a73f2aa605f81.d
+  DESC = Building ToyCombine.inc...
+  depfile = CMakeFiles/d/85f6639e33cad86f987f8f0e8d5c0d8f0d860ea8a82862b0114a73f2aa605f81.d
+  deps = gcc
+  restat = 1
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# /Users/kellensun/Documents/projects/mlir-toy/Ch4/CMakeLists.txt
+# =============================================================================
+
+
+#############################################
+# Utility command for edit_cache
+
+build Ch4/include/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = cd /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include && /opt/homebrew/bin/ccmake -S/Users/kellensun/Documents/projects/mlir-toy -B/Users/kellensun/Documents/projects/mlir-toy/build
+  DESC = Running CMake cache editor...
+  pool = console
+  restat = 1
+
+build Ch4/include/edit_cache: phony Ch4/include/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build Ch4/include/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = cd /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include && /opt/homebrew/bin/cmake --regenerate-during-build -S/Users/kellensun/Documents/projects/mlir-toy -B/Users/kellensun/Documents/projects/mlir-toy/build
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build Ch4/include/rebuild_cache: phony Ch4/include/CMakeFiles/rebuild_cache.util
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/CMakeLists.txt
+# =============================================================================
+
+
+#############################################
+# Utility command for ToyCh4OpsIncGen
+
+build Ch4/include/toy/ToyCh4OpsIncGen: phony Ch4/include/toy/CMakeFiles/ToyCh4OpsIncGen Ch4/include/toy/Dialect.cpp.inc Ch4/include/toy/Dialect.h.inc Ch4/include/toy/Ops.cpp.inc Ch4/include/toy/Ops.h.inc
+
+
+#############################################
+# Utility command for ToyCh4ShapeInferenceInterfaceIncGen
+
+build Ch4/include/toy/ToyCh4ShapeInferenceInterfaceIncGen: phony Ch4/include/toy/CMakeFiles/ToyCh4ShapeInferenceInterfaceIncGen Ch4/include/toy/Dialect.cpp.inc Ch4/include/toy/Dialect.h.inc Ch4/include/toy/Ops.cpp.inc Ch4/include/toy/Ops.h.inc Ch4/include/toy/ShapeInferenceOpInterfaces.cpp.inc Ch4/include/toy/ShapeInferenceOpInterfaces.h.inc Ch4/include/toy/ToyCh4OpsIncGen
+
+
+#############################################
+# Utility command for edit_cache
+
+build Ch4/include/toy/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = cd /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy && /opt/homebrew/bin/ccmake -S/Users/kellensun/Documents/projects/mlir-toy -B/Users/kellensun/Documents/projects/mlir-toy/build
+  DESC = Running CMake cache editor...
+  pool = console
+  restat = 1
+
+build Ch4/include/toy/edit_cache: phony Ch4/include/toy/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build Ch4/include/toy/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = cd /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy && /opt/homebrew/bin/cmake --regenerate-during-build -S/Users/kellensun/Documents/projects/mlir-toy -B/Users/kellensun/Documents/projects/mlir-toy/build
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build Ch4/include/toy/rebuild_cache: phony Ch4/include/toy/CMakeFiles/rebuild_cache.util
+
+
+#############################################
+# Phony custom command for Ch4/include/toy/CMakeFiles/ToyCh4OpsIncGen
+
+build Ch4/include/toy/CMakeFiles/ToyCh4OpsIncGen | ${cmake_ninja_workdir}Ch4/include/toy/CMakeFiles/ToyCh4OpsIncGen: phony Ch4/include/toy/Ops.h.inc Ch4/include/toy/Ops.h.inc Ch4/include/toy/Ops.cpp.inc Ch4/include/toy/Ops.cpp.inc Ch4/include/toy/Dialect.h.inc Ch4/include/toy/Dialect.h.inc Ch4/include/toy/Dialect.cpp.inc Ch4/include/toy/Dialect.cpp.inc
+
+
+#############################################
+# Custom command for Ch4/include/toy/Dialect.cpp.inc
+
+build Ch4/include/toy/Dialect.cpp.inc | ${cmake_ninja_workdir}Ch4/include/toy/Dialect.cpp.inc: CUSTOM_COMMAND /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/Ops.td
+  COMMAND = cd /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy && /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen -gen-dialect-defs -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/Ops.td --write-if-changed -o Dialect.cpp.inc -d Dialect.cpp.inc.d && /opt/homebrew/bin/cmake -E cmake_transform_depfile Ninja gccdepfile /Users/kellensun/Documents/projects/mlir-toy /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy /Users/kellensun/Documents/projects/mlir-toy/build /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy/Dialect.cpp.inc.d /Users/kellensun/Documents/projects/mlir-toy/build/CMakeFiles/d/40322c49f8c0e37506097f2fb1ac3ba7dd4c41b7c6dc0bd415774383d7f596ac.d
+  DESC = Building Dialect.cpp.inc...
+  depfile = CMakeFiles/d/40322c49f8c0e37506097f2fb1ac3ba7dd4c41b7c6dc0bd415774383d7f596ac.d
+  deps = gcc
+  restat = 1
+
+
+#############################################
+# Custom command for Ch4/include/toy/Dialect.h.inc
+
+build Ch4/include/toy/Dialect.h.inc | ${cmake_ninja_workdir}Ch4/include/toy/Dialect.h.inc: CUSTOM_COMMAND /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/Ops.td
+  COMMAND = cd /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy && /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen -gen-dialect-decls -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/Ops.td --write-if-changed -o Dialect.h.inc -d Dialect.h.inc.d && /opt/homebrew/bin/cmake -E cmake_transform_depfile Ninja gccdepfile /Users/kellensun/Documents/projects/mlir-toy /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy /Users/kellensun/Documents/projects/mlir-toy/build /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy/Dialect.h.inc.d /Users/kellensun/Documents/projects/mlir-toy/build/CMakeFiles/d/7097ea671bf696591bb792aee1e6e00d4fcdc398a49b52a19d36bb831c38b812.d
+  DESC = Building Dialect.h.inc...
+  depfile = CMakeFiles/d/7097ea671bf696591bb792aee1e6e00d4fcdc398a49b52a19d36bb831c38b812.d
+  deps = gcc
+  restat = 1
+
+
+#############################################
+# Custom command for Ch4/include/toy/Ops.cpp.inc
+
+build Ch4/include/toy/Ops.cpp.inc | ${cmake_ninja_workdir}Ch4/include/toy/Ops.cpp.inc: CUSTOM_COMMAND /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/Ops.td
+  COMMAND = cd /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy && /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen -gen-op-defs -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/Ops.td --write-if-changed -o Ops.cpp.inc -d Ops.cpp.inc.d && /opt/homebrew/bin/cmake -E cmake_transform_depfile Ninja gccdepfile /Users/kellensun/Documents/projects/mlir-toy /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy /Users/kellensun/Documents/projects/mlir-toy/build /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy/Ops.cpp.inc.d /Users/kellensun/Documents/projects/mlir-toy/build/CMakeFiles/d/d9662cab7fdbfe7a0673171316ae1092305b42058dcac5fe8a0e733da251261f.d
+  DESC = Building Ops.cpp.inc...
+  depfile = CMakeFiles/d/d9662cab7fdbfe7a0673171316ae1092305b42058dcac5fe8a0e733da251261f.d
+  deps = gcc
+  restat = 1
+
+
+#############################################
+# Custom command for Ch4/include/toy/Ops.h.inc
+
+build Ch4/include/toy/Ops.h.inc | ${cmake_ninja_workdir}Ch4/include/toy/Ops.h.inc: CUSTOM_COMMAND /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/Ops.td
+  COMMAND = cd /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy && /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen -gen-op-decls -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/Ops.td --write-if-changed -o Ops.h.inc -d Ops.h.inc.d && /opt/homebrew/bin/cmake -E cmake_transform_depfile Ninja gccdepfile /Users/kellensun/Documents/projects/mlir-toy /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy /Users/kellensun/Documents/projects/mlir-toy/build /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy/Ops.h.inc.d /Users/kellensun/Documents/projects/mlir-toy/build/CMakeFiles/d/2e10fbd3754d443bcaa9d976216f2384a29aadb737b52aea42b149d630068765.d
+  DESC = Building Ops.h.inc...
+  depfile = CMakeFiles/d/2e10fbd3754d443bcaa9d976216f2384a29aadb737b52aea42b149d630068765.d
+  deps = gcc
+  restat = 1
+
+
+#############################################
+# Phony custom command for Ch4/include/toy/CMakeFiles/ToyCh4ShapeInferenceInterfaceIncGen
+
+build Ch4/include/toy/CMakeFiles/ToyCh4ShapeInferenceInterfaceIncGen | ${cmake_ninja_workdir}Ch4/include/toy/CMakeFiles/ToyCh4ShapeInferenceInterfaceIncGen: phony Ch4/include/toy/Ops.h.inc Ch4/include/toy/Ops.h.inc Ch4/include/toy/Ops.cpp.inc Ch4/include/toy/Ops.cpp.inc Ch4/include/toy/Dialect.h.inc Ch4/include/toy/Dialect.h.inc Ch4/include/toy/Dialect.cpp.inc Ch4/include/toy/Dialect.cpp.inc Ch4/include/toy/ShapeInferenceOpInterfaces.h.inc Ch4/include/toy/ShapeInferenceOpInterfaces.h.inc Ch4/include/toy/ShapeInferenceOpInterfaces.cpp.inc Ch4/include/toy/ShapeInferenceOpInterfaces.cpp.inc || Ch4/include/toy/ToyCh4OpsIncGen
+
+
+#############################################
+# Custom command for Ch4/include/toy/ShapeInferenceOpInterfaces.cpp.inc
+
+build Ch4/include/toy/ShapeInferenceOpInterfaces.cpp.inc | ${cmake_ninja_workdir}Ch4/include/toy/ShapeInferenceOpInterfaces.cpp.inc: CUSTOM_COMMAND /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/ShapeInferenceInterface.td || Ch4/include/toy/ToyCh4OpsIncGen
+  COMMAND = cd /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy && /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen -gen-op-interface-defs -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/ShapeInferenceInterface.td --write-if-changed -o ShapeInferenceOpInterfaces.cpp.inc -d ShapeInferenceOpInterfaces.cpp.inc.d && /opt/homebrew/bin/cmake -E cmake_transform_depfile Ninja gccdepfile /Users/kellensun/Documents/projects/mlir-toy /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy /Users/kellensun/Documents/projects/mlir-toy/build /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy/ShapeInferenceOpInterfaces.cpp.inc.d /Users/kellensun/Documents/projects/mlir-toy/build/CMakeFiles/d/d69f404c517bfe0ce95157ddd9dfc4677cad77e6b2ae7bbf1b675f19380382ef.d
+  DESC = Building ShapeInferenceOpInterfaces.cpp.inc...
+  depfile = CMakeFiles/d/d69f404c517bfe0ce95157ddd9dfc4677cad77e6b2ae7bbf1b675f19380382ef.d
+  deps = gcc
+  restat = 1
+
+
+#############################################
+# Custom command for Ch4/include/toy/ShapeInferenceOpInterfaces.h.inc
+
+build Ch4/include/toy/ShapeInferenceOpInterfaces.h.inc | ${cmake_ninja_workdir}Ch4/include/toy/ShapeInferenceOpInterfaces.h.inc: CUSTOM_COMMAND /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/ShapeInferenceInterface.td || Ch4/include/toy/ToyCh4OpsIncGen
+  COMMAND = cd /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy && /opt/homebrew/Cellar/llvm/23.1.6/bin/mlir-tblgen -gen-op-interface-decls -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/opt/homebrew/Cellar/llvm/23.1.6/include -I/Users/kellensun/Documents/projects/mlir-toy/Ch4/include /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/ShapeInferenceInterface.td --write-if-changed -o ShapeInferenceOpInterfaces.h.inc -d ShapeInferenceOpInterfaces.h.inc.d && /opt/homebrew/bin/cmake -E cmake_transform_depfile Ninja gccdepfile /Users/kellensun/Documents/projects/mlir-toy /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy /Users/kellensun/Documents/projects/mlir-toy/build /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy/ShapeInferenceOpInterfaces.h.inc.d /Users/kellensun/Documents/projects/mlir-toy/build/CMakeFiles/d/c9403ddaf4887464064e3a378c50669a74167c3d7e73df4285c58de11f153fcc.d
+  DESC = Building ShapeInferenceOpInterfaces.h.inc...
+  depfile = CMakeFiles/d/c9403ddaf4887464064e3a378c50669a74167c3d7e73df4285c58de11f153fcc.d
+  deps = gcc
+  restat = 1
+
 
 #############################################
 # Build dependencies for all tests
@@ -649,11 +931,19 @@ build ToyCh3CombineIncGen: phony Ch3/ToyCh3CombineIncGen
 
 build ToyCh3OpsIncGen: phony Ch3/include/toy/ToyCh3OpsIncGen
 
+build ToyCh4CombineIncGen: phony Ch4/ToyCh4CombineIncGen
+
+build ToyCh4OpsIncGen: phony Ch4/include/toy/ToyCh4OpsIncGen
+
+build ToyCh4ShapeInferenceInterfaceIncGen: phony Ch4/include/toy/ToyCh4ShapeInferenceInterfaceIncGen
+
 build toyc-ch1: phony Ch1/toyc-ch1
 
 build toyc-ch2: phony Ch2/toyc-ch2
 
 build toyc-ch3: phony Ch3/toyc-ch3
+
+build toyc-ch4: phony Ch4/toyc-ch4
 
 # =============================================================================
 # Folder targets.
@@ -663,7 +953,7 @@ build toyc-ch3: phony Ch3/toyc-ch3
 #############################################
 # Folder: /Users/kellensun/Documents/projects/mlir-toy/build
 
-build all: phony Ch1/all Ch2/all Ch3/all
+build all: phony Ch1/all Ch2/all Ch3/all Ch4/all
 
 # =============================================================================
 
@@ -715,20 +1005,41 @@ build Ch3/include/all: phony Ch3/include/toy/all
 build Ch3/include/toy/all: phony
 
 # =============================================================================
+
+#############################################
+# Folder: /Users/kellensun/Documents/projects/mlir-toy/build/Ch4
+
+build Ch4/all: phony Ch4/toyc-ch4 Ch4/include/all
+
+# =============================================================================
+
+#############################################
+# Folder: /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include
+
+build Ch4/include/all: phony Ch4/include/toy/all
+
+# =============================================================================
+
+#############################################
+# Folder: /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy
+
+build Ch4/include/toy/all: phony
+
+# =============================================================================
 # Built-in targets
 
 
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja /Users/kellensun/Documents/projects/mlir-toy/build/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch1/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch2/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch2/include/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch2/include/toy/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch3/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch3/include/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch3/include/toy/cmake_install.cmake: RERUN_CMAKE | /Users/kellensun/Documents/projects/mlir-toy/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch1/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch2/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch2/include/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch2/include/toy/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch3/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch3/include/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch3/include/toy/CMakeLists.txt /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/llvm/LLVM-Config.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/llvm/LLVMExports-release.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/llvm/LLVMExports.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/mlir/AddMLIR.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/mlir/MLIRTargets-release.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/mlir/MLIRTargets.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/AddLLVM.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/CheckCompilerVersion.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/CheckProblematicConfigurations.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/DetermineGCCCompatible.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/FindFFI.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/FindLibEdit.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/FindLibXml2.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/Findzstd.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/HandleLLVMOptions.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/HandleLLVMStdlib.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVM-Config.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMConfig.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMConfigVersion.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMDistributionSupport.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMProcessSources.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/TableGen.cmake /opt/homebrew/opt/llvm/lib/cmake/mlir/MLIRConfig.cmake /opt/homebrew/opt/llvm/lib/cmake/mlir/MLIRConfigVersion.cmake /opt/homebrew/share/cmake/Modules/CMakeCInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCXXInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake /opt/homebrew/share/cmake/Modules/CMakeCommonLanguageInclude.cmake /opt/homebrew/share/cmake/Modules/CMakeDependentOption.cmake /opt/homebrew/share/cmake/Modules/CMakeGenericSystem.cmake /opt/homebrew/share/cmake/Modules/CMakeInitializeConfigs.cmake /opt/homebrew/share/cmake/Modules/CMakeLanguageInformation.cmake /opt/homebrew/share/cmake/Modules/CMakePushCheckState.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake /opt/homebrew/share/cmake/Modules/CheckCCompilerFlag.cmake /opt/homebrew/share/cmake/Modules/CheckCSourceCompiles.cmake /opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake /opt/homebrew/share/cmake/Modules/CheckCXXSourceCompiles.cmake /opt/homebrew/share/cmake/Modules/CheckIncludeFile.cmake /opt/homebrew/share/cmake/Modules/CheckLinkerFlag.cmake /opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake /opt/homebrew/share/cmake/Modules/Compiler/AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Compiler/AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake /opt/homebrew/share/cmake/Modules/Compiler/Clang.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU.cmake /opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake /opt/homebrew/share/cmake/Modules/FindPackageMessage.cmake /opt/homebrew/share/cmake/Modules/FindPkgConfig.cmake /opt/homebrew/share/cmake/Modules/FindZLIB.cmake /opt/homebrew/share/cmake/Modules/GNUInstallDirs.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckCommon.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckFlagCommonConfig.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckLinkerFlag.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake /opt/homebrew/share/cmake/Modules/Linker/AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Linker/AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Linker/AppleClang.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-Clang-C.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-Clang-CXX.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-Clang.cmake /opt/homebrew/share/cmake/Modules/Platform/Darwin-Initialize.cmake /opt/homebrew/share/cmake/Modules/Platform/Darwin.cmake /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang.cmake /opt/homebrew/share/cmake/Modules/Platform/UnixPaths.cmake /opt/homebrew/share/cmake/Modules/SelectLibraryConfigurations.cmake CMakeCache.txt CMakeFiles/4.5.1/CMakeCCompiler.cmake CMakeFiles/4.5.1/CMakeCXXCompiler.cmake CMakeFiles/4.5.1/CMakeSystem.cmake
+build build.ninja /Users/kellensun/Documents/projects/mlir-toy/build/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch1/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch2/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch2/include/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch2/include/toy/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch3/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch3/include/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch3/include/toy/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/cmake_install.cmake /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy/cmake_install.cmake: RERUN_CMAKE | /Users/kellensun/Documents/projects/mlir-toy/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch1/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch2/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch2/include/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch2/include/toy/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch3/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch3/include/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch3/include/toy/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch4/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/CMakeLists.txt /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/llvm/LLVM-Config.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/llvm/LLVMExports-release.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/llvm/LLVMExports.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/mlir/AddMLIR.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/mlir/MLIRTargets-release.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/mlir/MLIRTargets.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/AddLLVM.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/CheckCompilerVersion.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/CheckProblematicConfigurations.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/DetermineGCCCompatible.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/FindFFI.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/FindLibEdit.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/FindLibXml2.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/Findzstd.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/HandleLLVMOptions.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/HandleLLVMStdlib.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVM-Config.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMConfig.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMConfigVersion.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMDistributionSupport.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMProcessSources.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/TableGen.cmake /opt/homebrew/opt/llvm/lib/cmake/mlir/MLIRConfig.cmake /opt/homebrew/opt/llvm/lib/cmake/mlir/MLIRConfigVersion.cmake /opt/homebrew/share/cmake/Modules/CMakeCInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCXXInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake /opt/homebrew/share/cmake/Modules/CMakeCommonLanguageInclude.cmake /opt/homebrew/share/cmake/Modules/CMakeDependentOption.cmake /opt/homebrew/share/cmake/Modules/CMakeGenericSystem.cmake /opt/homebrew/share/cmake/Modules/CMakeInitializeConfigs.cmake /opt/homebrew/share/cmake/Modules/CMakeLanguageInformation.cmake /opt/homebrew/share/cmake/Modules/CMakePushCheckState.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake /opt/homebrew/share/cmake/Modules/CheckCCompilerFlag.cmake /opt/homebrew/share/cmake/Modules/CheckCSourceCompiles.cmake /opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake /opt/homebrew/share/cmake/Modules/CheckCXXSourceCompiles.cmake /opt/homebrew/share/cmake/Modules/CheckIncludeFile.cmake /opt/homebrew/share/cmake/Modules/CheckLinkerFlag.cmake /opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake /opt/homebrew/share/cmake/Modules/Compiler/AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Compiler/AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake /opt/homebrew/share/cmake/Modules/Compiler/Clang.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU.cmake /opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake /opt/homebrew/share/cmake/Modules/FindPackageMessage.cmake /opt/homebrew/share/cmake/Modules/FindPkgConfig.cmake /opt/homebrew/share/cmake/Modules/FindZLIB.cmake /opt/homebrew/share/cmake/Modules/GNUInstallDirs.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckCommon.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckFlagCommonConfig.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckLinkerFlag.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake /opt/homebrew/share/cmake/Modules/Linker/AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Linker/AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Linker/AppleClang.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-Clang-C.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-Clang-CXX.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-Clang.cmake /opt/homebrew/share/cmake/Modules/Platform/Darwin-Initialize.cmake /opt/homebrew/share/cmake/Modules/Platform/Darwin.cmake /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang.cmake /opt/homebrew/share/cmake/Modules/Platform/UnixPaths.cmake /opt/homebrew/share/cmake/Modules/SelectLibraryConfigurations.cmake CMakeCache.txt CMakeFiles/4.5.1/CMakeCCompiler.cmake CMakeFiles/4.5.1/CMakeCXXCompiler.cmake CMakeFiles/4.5.1/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build /Users/kellensun/Documents/projects/mlir-toy/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch1/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch2/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch2/include/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch2/include/toy/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch3/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch3/include/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch3/include/toy/CMakeLists.txt /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/llvm/LLVM-Config.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/llvm/LLVMExports-release.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/llvm/LLVMExports.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/mlir/AddMLIR.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/mlir/MLIRTargets-release.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/mlir/MLIRTargets.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/AddLLVM.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/CheckCompilerVersion.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/CheckProblematicConfigurations.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/DetermineGCCCompatible.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/FindFFI.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/FindLibEdit.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/FindLibXml2.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/Findzstd.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/HandleLLVMOptions.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/HandleLLVMStdlib.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVM-Config.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMConfig.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMConfigVersion.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMDistributionSupport.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMProcessSources.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/TableGen.cmake /opt/homebrew/opt/llvm/lib/cmake/mlir/MLIRConfig.cmake /opt/homebrew/opt/llvm/lib/cmake/mlir/MLIRConfigVersion.cmake /opt/homebrew/share/cmake/Modules/CMakeCInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCXXInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake /opt/homebrew/share/cmake/Modules/CMakeCommonLanguageInclude.cmake /opt/homebrew/share/cmake/Modules/CMakeDependentOption.cmake /opt/homebrew/share/cmake/Modules/CMakeGenericSystem.cmake /opt/homebrew/share/cmake/Modules/CMakeInitializeConfigs.cmake /opt/homebrew/share/cmake/Modules/CMakeLanguageInformation.cmake /opt/homebrew/share/cmake/Modules/CMakePushCheckState.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake /opt/homebrew/share/cmake/Modules/CheckCCompilerFlag.cmake /opt/homebrew/share/cmake/Modules/CheckCSourceCompiles.cmake /opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake /opt/homebrew/share/cmake/Modules/CheckCXXSourceCompiles.cmake /opt/homebrew/share/cmake/Modules/CheckIncludeFile.cmake /opt/homebrew/share/cmake/Modules/CheckLinkerFlag.cmake /opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake /opt/homebrew/share/cmake/Modules/Compiler/AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Compiler/AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake /opt/homebrew/share/cmake/Modules/Compiler/Clang.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU.cmake /opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake /opt/homebrew/share/cmake/Modules/FindPackageMessage.cmake /opt/homebrew/share/cmake/Modules/FindPkgConfig.cmake /opt/homebrew/share/cmake/Modules/FindZLIB.cmake /opt/homebrew/share/cmake/Modules/GNUInstallDirs.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckCommon.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckFlagCommonConfig.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckLinkerFlag.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake /opt/homebrew/share/cmake/Modules/Linker/AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Linker/AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Linker/AppleClang.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-Clang-C.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-Clang-CXX.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-Clang.cmake /opt/homebrew/share/cmake/Modules/Platform/Darwin-Initialize.cmake /opt/homebrew/share/cmake/Modules/Platform/Darwin.cmake /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang.cmake /opt/homebrew/share/cmake/Modules/Platform/UnixPaths.cmake /opt/homebrew/share/cmake/Modules/SelectLibraryConfigurations.cmake CMakeCache.txt CMakeFiles/4.5.1/CMakeCCompiler.cmake CMakeFiles/4.5.1/CMakeCXXCompiler.cmake CMakeFiles/4.5.1/CMakeSystem.cmake: phony
+build /Users/kellensun/Documents/projects/mlir-toy/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch1/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch2/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch2/include/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch2/include/toy/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch3/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch3/include/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch3/include/toy/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch4/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/CMakeLists.txt /Users/kellensun/Documents/projects/mlir-toy/Ch4/include/toy/CMakeLists.txt /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/llvm/LLVM-Config.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/llvm/LLVMExports-release.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/llvm/LLVMExports.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/mlir/AddMLIR.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/mlir/MLIRTargets-release.cmake /opt/homebrew/Cellar/llvm/23.1.6/lib/cmake/mlir/MLIRTargets.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/AddLLVM.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/CheckCompilerVersion.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/CheckProblematicConfigurations.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/DetermineGCCCompatible.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/FindFFI.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/FindLibEdit.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/FindLibXml2.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/Findzstd.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/HandleLLVMOptions.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/HandleLLVMStdlib.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVM-Config.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMConfig.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMConfigVersion.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMDistributionSupport.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/LLVMProcessSources.cmake /opt/homebrew/opt/llvm/lib/cmake/llvm/TableGen.cmake /opt/homebrew/opt/llvm/lib/cmake/mlir/MLIRConfig.cmake /opt/homebrew/opt/llvm/lib/cmake/mlir/MLIRConfigVersion.cmake /opt/homebrew/share/cmake/Modules/CMakeCInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCXXInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake /opt/homebrew/share/cmake/Modules/CMakeCommonLanguageInclude.cmake /opt/homebrew/share/cmake/Modules/CMakeDependentOption.cmake /opt/homebrew/share/cmake/Modules/CMakeGenericSystem.cmake /opt/homebrew/share/cmake/Modules/CMakeInitializeConfigs.cmake /opt/homebrew/share/cmake/Modules/CMakeLanguageInformation.cmake /opt/homebrew/share/cmake/Modules/CMakePushCheckState.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake /opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake /opt/homebrew/share/cmake/Modules/CheckCCompilerFlag.cmake /opt/homebrew/share/cmake/Modules/CheckCSourceCompiles.cmake /opt/homebrew/share/cmake/Modules/CheckCXXCompilerFlag.cmake /opt/homebrew/share/cmake/Modules/CheckCXXSourceCompiles.cmake /opt/homebrew/share/cmake/Modules/CheckIncludeFile.cmake /opt/homebrew/share/cmake/Modules/CheckLinkerFlag.cmake /opt/homebrew/share/cmake/Modules/CheckSymbolExists.cmake /opt/homebrew/share/cmake/Modules/Compiler/AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Compiler/AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake /opt/homebrew/share/cmake/Modules/Compiler/Clang.cmake /opt/homebrew/share/cmake/Modules/Compiler/GNU.cmake /opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake /opt/homebrew/share/cmake/Modules/FindPackageMessage.cmake /opt/homebrew/share/cmake/Modules/FindPkgConfig.cmake /opt/homebrew/share/cmake/Modules/FindZLIB.cmake /opt/homebrew/share/cmake/Modules/GNUInstallDirs.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckCommon.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckCompilerFlag.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckFlagCommonConfig.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckLinkerFlag.cmake /opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake /opt/homebrew/share/cmake/Modules/Linker/AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Linker/AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Linker/AppleClang.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-Clang-C.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-Clang-CXX.cmake /opt/homebrew/share/cmake/Modules/Platform/Apple-Clang.cmake /opt/homebrew/share/cmake/Modules/Platform/Darwin-Initialize.cmake /opt/homebrew/share/cmake/Modules/Platform/Darwin.cmake /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang-C.cmake /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang-CXX.cmake /opt/homebrew/share/cmake/Modules/Platform/Linker/Apple-AppleClang.cmake /opt/homebrew/share/cmake/Modules/Platform/UnixPaths.cmake /opt/homebrew/share/cmake/Modules/SelectLibraryConfigurations.cmake CMakeCache.txt CMakeFiles/4.5.1/CMakeCCompiler.cmake CMakeFiles/4.5.1/CMakeCXXCompiler.cmake CMakeFiles/4.5.1/CMakeSystem.cmake: phony
 
 
 #############################################
