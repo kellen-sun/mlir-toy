@@ -187,7 +187,7 @@ mlir::ParseResult AddOp::parse(mlir::OpAsmParser &parser,
 void AddOp::print(mlir::OpAsmPrinter &p) { printBinaryOp(p, *this); }
 
 //===----------------------------------------------------------------------===//
-// AddOp
+// NegateOp
 //===----------------------------------------------------------------------===//
 
 void NegateOp::build(mlir::OpBuilder &builder, mlir::OperationState &state,
