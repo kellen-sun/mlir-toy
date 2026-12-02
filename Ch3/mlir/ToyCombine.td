@@ -34,6 +34,9 @@ include "toy/Ops.td"
 def ReshapeReshapeOptPattern : Pat<(ReshapeOp(ReshapeOp $arg)),
                                    (ReshapeOp $arg)>;
 
+// NegateOp(NegateOp(x)) = x
+def NegateNegateOptPattern : Pat<(NegateOp (NegateOp $arg)), (replaceWithValue $arg)>;
+
 //===----------------------------------------------------------------------===//
 // Pattern-Match and Rewrite using Native Code Call
 //===----------------------------------------------------------------------===//

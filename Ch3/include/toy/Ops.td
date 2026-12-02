@@ -125,6 +125,8 @@ def NegateOp : Toy_Op<"negate", [Pure]> {
   ];
 
   let assemblyFormat = "$inp attr-dict `:` type($inp) `to` type(results)";
+
+  let hasCanonicalizer = 1;
 }
 
 //===----------------------------------------------------------------------===//
