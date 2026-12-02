@@ -8,7 +8,7 @@
 \*===----------------------------------------------------------------------===*/
 
 /* Generated from:
-    ToyCombine.td:47
+    ToyCombine.td:50
 */
 struct FoldConstantReshapeOptPattern : public ::mlir::RewritePattern {
   FoldConstantReshapeOptPattern(::mlir::MLIRContext *context)
@@ -75,7 +75,52 @@ struct FoldConstantReshapeOptPattern : public ::mlir::RewritePattern {
 };
 
 /* Generated from:
-    ToyCombine.td:60
+    ToyCombine.td:38
+*/
+struct NegateNegateOptPattern : public ::mlir::RewritePattern {
+  NegateNegateOptPattern(::mlir::MLIRContext *context)
+      : ::mlir::RewritePattern("toy.negate", 2, context, {}) {}
+  ::llvm::LogicalResult matchAndRewrite(::mlir::Operation *op0,
+      ::mlir::PatternRewriter &rewriter) const override {
+    // Variables for capturing values and attributes used while creating ops
+    ::mlir::Operation::operand_range arg(op0->getOperands());
+    ::llvm::SmallVector<::mlir::Operation *, 4> tblgen_ops;
+
+    // Match
+    tblgen_ops.push_back(op0);
+    auto castedOp0 = ::llvm::dyn_cast<::mlir::toy::NegateOp>(op0); (void)castedOp0;
+    {
+      auto *op1 = (*castedOp0.getODSOperands(0).begin()).getDefiningOp();
+      if (!(op1)){
+        return rewriter.notifyMatchFailure(castedOp0, [&](::mlir::Diagnostic &diag) {
+          diag << "There's no operation that defines operand 0 of castedOp0";
+        });
+      }
+      auto castedOp1 = ::llvm::dyn_cast<::mlir::toy::NegateOp>(op1); (void)castedOp1;
+      if (!(castedOp1)){
+        return rewriter.notifyMatchFailure(op1, [&](::mlir::Diagnostic &diag) {
+          diag << "castedOp1 is not ::mlir::toy::NegateOp type";
+        });
+      }
+      arg = castedOp1.getODSOperands(0);
+      tblgen_ops.push_back(op1);
+    }
+
+    // Rewrite
+    auto odsLoc = rewriter.getFusedLoc({tblgen_ops[0]->getLoc(), tblgen_ops[1]->getLoc()}); (void)odsLoc;
+    ::llvm::SmallVector<::mlir::Value, 4> tblgen_repl_values;
+
+    for (auto v: ::llvm::SmallVector<::mlir::Value, 4>{ arg }) {
+      tblgen_repl_values.push_back(v);
+    }
+
+    rewriter.replaceOp(op0, tblgen_repl_values);
+    return ::mlir::success();
+  }
+};
+
+/* Generated from:
+    ToyCombine.td:63
 */
 struct RedundantReshapeOptPattern : public ::mlir::RewritePattern {
   RedundantReshapeOptPattern(::mlir::MLIRContext *context)
@@ -169,6 +214,7 @@ struct ReshapeReshapeOptPattern : public ::mlir::RewritePattern {
 
 [[maybe_unused]] void populateWithGenerated(::mlir::RewritePatternSet &patterns) {
   patterns.add<FoldConstantReshapeOptPattern>(patterns.getContext());
+  patterns.add<NegateNegateOptPattern>(patterns.getContext());
   patterns.add<RedundantReshapeOptPattern>(patterns.getContext());
   patterns.add<ReshapeReshapeOptPattern>(patterns.getContext());
 }
