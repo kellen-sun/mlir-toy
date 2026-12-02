@@ -20,3 +20,12 @@
 /Users/kellensun/Documents/projects/mlir-toy/build/Ch2/include/toy/CMakeFiles/ToyCh2OpsIncGen.dir
 /Users/kellensun/Documents/projects/mlir-toy/build/Ch2/include/toy/CMakeFiles/edit_cache.dir
 /Users/kellensun/Documents/projects/mlir-toy/build/Ch2/include/toy/CMakeFiles/rebuild_cache.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch3/CMakeFiles/ToyCh3CombineIncGen.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch3/CMakeFiles/toyc-ch3.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch3/CMakeFiles/edit_cache.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch3/CMakeFiles/rebuild_cache.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch3/include/CMakeFiles/edit_cache.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch3/include/CMakeFiles/rebuild_cache.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch3/include/toy/CMakeFiles/ToyCh3OpsIncGen.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch3/include/toy/CMakeFiles/edit_cache.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch3/include/toy/CMakeFiles/rebuild_cache.dir
