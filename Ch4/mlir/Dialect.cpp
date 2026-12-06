@@ -263,6 +263,8 @@ void NegateOp::build(mlir::OpBuilder &builder, mlir::OperationState &state,
   state.addOperands({inp});
 }
 
+void NegateOp::inferShapes() { getResult().setType(getInp().getType()); }
+
 //===----------------------------------------------------------------------===//
 // CastOp
 //===----------------------------------------------------------------------===//

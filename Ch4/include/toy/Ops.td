@@ -115,7 +115,8 @@ def AddOp : Toy_Op<"add",
 // NegateOp
 //===----------------------------------------------------------------------===//
 
-def NegateOp : Toy_Op<"negate", [Pure]> {
+def NegateOp : Toy_Op<"negate", 
+    [Pure, DeclareOpInterfaceMethods<ShapeInferenceOpInterface>]> {
   let summary = "Negates a tensor";
   let description = [{
     Negates a tensor while maintaining the shape
