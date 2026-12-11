@@ -11,7 +11,10 @@
 		"/Users/kellensun/Documents/projects/mlir-toy/build/Ch3/include/toy/cmake_install.cmake",
 		"/Users/kellensun/Documents/projects/mlir-toy/build/Ch4/cmake_install.cmake",
 		"/Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/cmake_install.cmake",
-		"/Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy/cmake_install.cmake"
+		"/Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy/cmake_install.cmake",
+		"/Users/kellensun/Documents/projects/mlir-toy/build/Ch5/cmake_install.cmake",
+		"/Users/kellensun/Documents/projects/mlir-toy/build/Ch5/include/cmake_install.cmake",
+		"/Users/kellensun/Documents/projects/mlir-toy/build/Ch5/include/toy/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

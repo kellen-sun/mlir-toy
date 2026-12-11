@@ -39,3 +39,13 @@
 /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy/CMakeFiles/ToyCh4ShapeInferenceInterfaceIncGen.dir
 /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy/CMakeFiles/edit_cache.dir
 /Users/kellensun/Documents/projects/mlir-toy/build/Ch4/include/toy/CMakeFiles/rebuild_cache.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch5/CMakeFiles/ToyCh5CombineIncGen.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch5/CMakeFiles/toyc-ch5.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch5/CMakeFiles/edit_cache.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch5/CMakeFiles/rebuild_cache.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch5/include/CMakeFiles/edit_cache.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch5/include/CMakeFiles/rebuild_cache.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch5/include/toy/CMakeFiles/ToyCh5OpsIncGen.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch5/include/toy/CMakeFiles/ToyCh5ShapeInferenceInterfaceIncGen.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch5/include/toy/CMakeFiles/edit_cache.dir
+/Users/kellensun/Documents/projects/mlir-toy/build/Ch5/include/toy/CMakeFiles/rebuild_cache.dir
