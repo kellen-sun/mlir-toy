@@ -299,6 +299,29 @@ struct TransposeOpLowering : public OpConversionPattern<toy::TransposeOp> {
   }
 };
 
+//===----------------------------------------------------------------------===//
+// ToyToAffine Conversion Patterns: Negate operations
+//===----------------------------------------------------------------------===//
+
+struct NegateOpLowering : public OpConversionPattern<toy::NegateOp> {
+  using OpConversionPattern<toy::NegateOp>::OpConversionPattern;
+
+  LogicalResult
+  matchAndRewrite(toy::NegateOp op, OpAdaptor adaptor,
+                  ConversionPatternRewriter &rewriter) const final {
+    auto loc = op->getLoc();
+    lowerOpToLoops(op, rewriter, [&](OpBuilder &builder, ValueRange loopIvs) {
+      Value input = adaptor.getInput();
+
+      // Negate the elements
+      auto loaded = affineLoadOp::create(builder, loc, input, loopIvs)
+      return arith::NegFOp::create(rewriter, loc, loaded);
+    });
+    return success();
+  }
+};
+
+
 } // namespace
 
 //===----------------------------------------------------------------------===//
@@ -350,7 +373,8 @@ void ToyToAffineLoweringPass::runOnOperation() {
   // the set of patterns that will lower the Toy operations.
   RewritePatternSet patterns(&getContext());
   patterns.add<AddOpLowering, ConstantOpLowering, FuncOpLowering, MulOpLowering,
-               PrintOpLowering, ReturnOpLowering, TransposeOpLowering>(
+               PrintOpLowering, ReturnOpLowering, TransposeOpLowering,
+               NegateOpLowering>(
       &getContext());
 
   // With the target and rewrite patterns defined, we can now attempt the
