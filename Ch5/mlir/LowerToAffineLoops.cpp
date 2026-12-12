@@ -315,7 +315,7 @@ struct NegateOpLowering : public OpConversionPattern<toy::NegateOp> {
 
       // Negate the elements
       auto loaded = affine::AffineLoadOp::create(builder, loc, input, loopIvs);
-      return arith::NegFOp::create(rewriter, loc, loaded);
+      return arith::NegFOp::create(builder, loc, loaded);
     });
     return success();
   }
