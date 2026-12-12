@@ -311,10 +311,10 @@ struct NegateOpLowering : public OpConversionPattern<toy::NegateOp> {
                   ConversionPatternRewriter &rewriter) const final {
     auto loc = op->getLoc();
     lowerOpToLoops(op, rewriter, [&](OpBuilder &builder, ValueRange loopIvs) {
-      Value input = adaptor.getInput();
+      Value input = adaptor.getInp();
 
       // Negate the elements
-      auto loaded = affine::affineLoadOp::create(builder, loc, input, loopIvs)
+      auto loaded = affine::AffineLoadOp::create(builder, loc, input, loopIvs);
       return arith::NegFOp::create(rewriter, loc, loaded);
     });
     return success();
