@@ -95,3 +95,5 @@
 79	3233	1797029176098375437	Ch5/CMakeFiles/toyc-ch5.dir/toyc.cpp.o	49b92f0fbad5c408
 81	3536	1797029176099841654	Ch5/CMakeFiles/toyc-ch5.dir/mlir/LowerToAffineLoops.cpp.o	863dd1e87f7bebd3
 3537	4171	1797029179555688398	Ch5/toyc-ch5	7a6859663bfa49c0
+11	2018	1797041546768282862	Ch5/CMakeFiles/toyc-ch5.dir/mlir/LowerToAffineLoops.cpp.o	863dd1e87f7bebd3
+2018	2619	1797041548775178576	Ch5/toyc-ch5	7a6859663bfa49c0
