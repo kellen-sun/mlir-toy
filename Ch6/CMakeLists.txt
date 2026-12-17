@@ -39,24 +39,6 @@ include_directories(${CMAKE_CURRENT_BINARY_DIR})
 include_directories(${CMAKE_CURRENT_BINARY_DIR}/include/)
 target_link_libraries(toyc-ch6
   PRIVATE
-    MLIRAnalysis
-    MLIRBuiltinToLLVMIRTranslation
-    MLIRCallInterfaces
-    MLIRCastInterfaces
+    MLIR
     MLIRExecutionEngine
-    MLIRFunctionInterfaces
-    MLIRIR
-    MLIRLLVMCommonConversion
-    MLIRLLVMDialect
-    MLIRLLVMToLLVMIRTranslation
-    MLIRMemRefDialect
-    MLIRParser
-    MLIRPass
-    MLIRRegisterAllDialects
-    MLIRRegisterAllExtensions
-    MLIRRegisterAllPasses
-    MLIRSideEffectInterfaces
-    MLIRSupport
-    MLIRTargetLLVMIRExport
-    MLIRTransforms
   )
